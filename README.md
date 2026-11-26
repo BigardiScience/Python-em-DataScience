@@ -1,16 +1,7 @@
 # Python em Data Science
 
-Estudos de Python voltados para análise de dados.
+Estudos de Python voltados pra análise de dados.
 
-## 📚 Conteúdo
+Nas primeiras aulas vi `round()` e os tipos de dados (`int`, `float`, `str`, `bool` e `None`). Na pasta [Dia2](./Dia2) entrei em listas, tuplas e dicionários, com exercícios em notebook Jupyter.
 
-| Arquivo | Assunto |
-|---|---|
-| [Aula01.py](./Aula01.py) e [Aula02.py](./Aula02.py) | `round()` e tipos de dados (`int`, `float`, `str`, `bool`, `None`) |
-| [Dia2/EstruturasdeDados.py](./Dia2/EstruturasdeDados.py) | Listas, tuplas e dicionários |
-| [Dia2/Exercicios_Estrutura_Dados.ipynb](./Dia2/Exercicios_Estrutura_Dados.ipynb) | Exercícios de estruturas de dados (notebook) |
-| [Dia2/treino.ipynb](./Dia2/treino.ipynb) | Treino prático (notebook) |
-
-## ▶️ Como rodar
-
-Os arquivos `.ipynb` abrem direto no GitHub, no Jupyter ou no Google Colab.
+Os `.ipynb` abrem direto aqui no GitHub, ou no Jupyter e no Google Colab se quiser rodar.
